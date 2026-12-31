@@ -10,7 +10,7 @@ This repository contains Java solutions to programming problems. Each solution i
 
 ### SearchX
 
-`solve` scans the array from the first element through index `N - 1`. It returns `"YES"` when it finds `X`, and `"NO"` if the scan completes without finding it. The implementation takes **O(N)** time and **O(1)** extra space.
+`solve(int N, int X, int[] A)` takes the number of entries to inspect (`N`), the target value (`X`), and the integer array (`A`). It scans indices `0` through `N - 1`, returning `"YES"` when it finds `X` and `"NO"` otherwise. The implementation takes **O(N)** time and **O(1)** extra space.
 
 The current `main` method runs a hard-coded example; it does not read input from standard input.
 
